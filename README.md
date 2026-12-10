@@ -1,75 +1,31 @@
 # Zohra's Digital Universe
 
-A Stage 1 portfolio project for SITE 1101: Personal Portfolio Website.
+## About the Project
 
-## Project focus
+This is my personal portfolio website, developed as part of the SITE 1101 Individual Project at ADA University.
 
-This project is the initial foundation for a dreamy, magical portfolio website inspired by floating islands, soft skies, and interactive exploration. The site is intentionally simple and modular so it can grow into a more complete portfolio later.
+The website introduces my background, skills, academic activities, and programming projects.
 
-Important note: this project does not invent personal biography, achievements, skills, qualifications, or project contributions. Placeholder text is used until authentic content is provided.
+## Projects
 
-## Current development status
+### Project 01 – Logic Gates Challenge
 
-- Homepage structure created
-- Modular CSS and JavaScript foundation established
-- Responsive layout and reusable CSS variables added
-- Explore My World button connected to smooth page navigation
-- Interactive fantasy world map prototype with five floating destination islands added
-- Keyboard-friendly island navigation and hover information panel included
-- Git history not created yet; review is still pending
-- GitHub Pages deployment is not yet configured
+An interactive project introducing NOT, AND, and OR logic gates through a game-based learning experience.
 
-## Project structure
+### Project 02 – Hour of Code
 
-```text
-.
-├── index.html
-├── README.md
-├── .gitignore
-├── ai-conversation-export.md
-├── css/
-│   ├── style.css
-│   ├── variables.css
-│   └── responsive.css
-├── js/
-│   ├── main.js
-│   ├── navigation.js
-│   └── interactions.js
-├── assets/
-│   ├── images/
-│   ├── icons/
-│   └── fonts/
-└── .vscode/
-```
+A community outreach activity at Kaspi Lyceum, where we introduced school students to programming concepts and algorithms through interactive coding challenges.
 
-## How to run locally
+### Project 03 – Robotics Project
 
-1. Open a terminal in this project folder.
-2. Start a local web server:
+A hands-on robotics project involving programming, testing, and controlling a robot using JavaScript.
 
-```bash
-python3 -m http.server 8000
-```
+## Technologies Used
 
-3. Open the site in a browser:
+- HTML
+- CSS
+- JavaScript
 
-```text
-http://localhost:8000
-```
+## Website
 
-## Important learning notes
-
-- HTML provides the structure of the page.
-- CSS controls the visual design, spacing, colors, and responsiveness.
-- JavaScript adds interaction without creating a full feature-heavy game yet.
-- Keeping files in separate folders makes the project easier to manage as it grows.
-
-## Git and deployment notes
-
-- Git is installed and available, but this project is not yet initialized as a Git repository.
-- No commit or push should be made before review.
-- GitHub Pages deployment will be planned after the content and layout are approved.
-
-## Academic requirement
-
-The website text uses placeholders rather than invented personal statements. If authentic writing is later provided, it can be inserted carefully into the relevant sections without changing the overall design.
+[Visit my portfolio](PASTE-YOUR-GITHUB-PAGES-LINK-HERE)
