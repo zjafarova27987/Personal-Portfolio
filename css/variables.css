@@ -1,19 +1,19 @@
 :root {
-  --bg-deep: #091321;
-  --bg-mid: #111d35;
-  --bg-sky: #c8d9ff;
-  --panel: rgba(17, 29, 53, 0.7);
-  --panel-strong: rgba(12, 20, 35, 0.9);
-  --panel-soft: rgba(255, 255, 255, 0.06);
-  --text-primary: #f6f3ff;
-  --text-secondary: #dfe7ff;
-  --accent: #d7b7ff;
-  --accent-strong: #b796ff;
-  --accent-warm: #ffd7a6;
-  --accent-cool: #b5e6ff;
-  --line: rgba(255, 255, 255, 0.12);
-  --shadow-soft: 0 18px 48px rgba(11, 17, 31, 0.28);
-  --shadow-strong: 0 30px 80px rgba(6, 11, 23, 0.45);
+  --bg-deep: #050505;
+  --bg-mid: #111111;
+  --bg-sky: #17131f;
+  --panel: #17131f;
+  --panel-strong: #111111;
+  --panel-soft: rgba(255, 255, 255, 0.04);
+  --text-primary: #ffffff;
+  --text-secondary: #b3b3b3;
+  --accent: #a78bfa;
+  --accent-strong: #8b5cf6;
+  --accent-warm: #e7c77a;
+  --accent-cool: #d8b4fe;
+  --line: #333333;
+  --shadow-soft: 0 18px 48px rgba(0, 0, 0, 0.42);
+  --shadow-strong: 0 30px 80px rgba(0, 0, 0, 0.62);
   --radius-sm: 12px;
   --radius-md: 20px;
   --radius-lg: 28px;
@@ -35,8 +35,9 @@ body {
   margin: 0;
   font-family: var(--font-body);
   background:
-    radial-gradient(circle at top, rgba(183, 150, 255, 0.22), transparent 28%),
-    linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 55%, #0c1731 100%);
+    radial-gradient(ellipse at 82% 18%, rgba(139, 92, 246, 0.07), transparent 30%),
+    radial-gradient(ellipse at 12% 58%, rgba(139, 92, 246, 0.035), transparent 34%),
+    var(--bg-deep);
   color: var(--text-primary);
 }
 

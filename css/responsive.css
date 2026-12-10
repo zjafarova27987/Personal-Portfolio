@@ -69,6 +69,21 @@
     padding: 1.25rem;
   }
 
+  .skill-constellation {
+    grid-template-columns: 1fr;
+    min-height: 420px;
+    padding: 1.25rem 1rem 1rem;
+  }
+
+  .skill-info-panel {
+    min-height: 0;
+  }
+
+  .skill-node {
+    min-width: 90px;
+    min-height: 90px;
+  }
+
   .profile-photo-wrap {
     min-height: 180px;
   }
@@ -83,6 +98,29 @@
 }
 
 @media (max-width: 700px) {
+  .robotics-project-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .robotics-project-visual {
+    min-height: 160px;
+  }
+
+  .robotics-video-card {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .robotics-video-card-arrow {
+    display: none;
+  }
+
+  .robotics-details-grid,
+  .robotics-video-section {
+    grid-template-columns: 1fr;
+  }
+
   .nav-shell {
     align-items: flex-start;
     justify-content: center;
@@ -167,6 +205,47 @@
     --orbit-radius: 125px;
   }
 
+  .skill-constellation {
+    min-height: 380px;
+  }
+
+  .skill-center {
+    width: min(150px, 42vw);
+  }
+
+  .skill-node {
+    min-width: 80px;
+    min-height: 80px;
+    padding: 0.55rem;
+  }
+
+  .skill-node[data-skill="excel"] {
+    top: 24%;
+    left: 20%;
+  }
+
+  .skill-node[data-skill="algorithms"] {
+    top: 24%;
+    right: 20%;
+  }
+
+  .skill-node[data-skill="html"] {
+    bottom: 18%;
+    left: 50%;
+  }
+
+  .skill-path-excel {
+    width: 110px;
+  }
+
+  .skill-path-algorithms {
+    width: 110px;
+  }
+
+  .skill-path-html {
+    height: 90px;
+  }
+
   .island-home,
   .island-story,
   .island-skills,
@@ -216,6 +295,19 @@
 
   .world-island {
     --orbit-radius: 110px;
+  }
+
+  .skill-constellation {
+    min-height: 340px;
+  }
+
+  .skill-node {
+    min-width: 72px;
+    min-height: 72px;
+  }
+
+  .skill-node span {
+    font-size: 0.58rem;
   }
 
   .island-home,
