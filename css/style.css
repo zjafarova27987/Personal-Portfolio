@@ -51,6 +51,10 @@
   flex-wrap: wrap;
 }
 
+.nav-toggle {
+  display: none;
+}
+
 .nav-link {
   padding: 0.7rem 1rem;
   border-radius: 999px;
